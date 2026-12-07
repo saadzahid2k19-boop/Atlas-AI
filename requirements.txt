@@ -1,0 +1,7 @@
+streamlit
+requests
+python-dotenv
+langchain>=1.0
+langchain-core>=1.0
+langchain-ollama>=1.0
+pillow
