@@ -92,11 +92,11 @@ There are no automated unit tests yet.
 
 ## How AI help was used
 
-I came up with the idea, chose the layout and look, and reviewed and ran every version. The code was written with AI assistance (Claude), working from my instructions. I am learning Python and AI engineering, and this project is part of that.
+I came up with the idea, chose the layout and look, and reviewed and ran every version. The code was partially written with AI assistance (Claude), working from my instructions. I am learning Python and AI engineering, and this project is part of that.
 
 ## Credits
 
-Idea and folder layout inspired by [WanderMind AI](https://github.com/Jiyabhaviksadaria/wandermind-ai-travel-agent-). Weather by Open-Meteo, rates by Exchange Rate API, map data by OpenStreetMap contributors, photos by the Pexels photographers listed in `images/credits.json`.
+Weather by Open-Meteo, rates by Exchange Rate API, map data by OpenStreetMap contributors, photos by the Pexels photographers listed in `images/credits.json`.
 
 ## License
 
